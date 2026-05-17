@@ -43,7 +43,6 @@ class FactorMinVariancePortfolio(QCAlgorithm):
         self.rebalance_interval = timedelta(days=100)  # Rebalance roughly every 4 months
         self.last_rebalance = datetime.min
         self.epsilon = 1e-6  # Small ridge for numerical stability
-        self.factor_exposure_limit = 0.5  # Not enforced yet
 
     def on_data(self, data: Slice):
         # -----------------------------
